@@ -15,3 +15,21 @@ controller.addMinUpDownConstraint( variable="u", index, minDown, minUp, lb, ub, 
 * `history` can be a vector of zeroes and ones that represent the status of the input before the start of the simulation. If you for example set `$history=[1 1]$`, it means that the input was greater than `lb` in the two time steps before the start of the simulation. If `$minDown=180$` and one timestep is 30 minutes long, the input will be forced to stay above `lb` in first three steps. Wenn no `history` is given it will be assumed that the input was zero before the start of the simulation.
 
 ** **Note!:** ** for the time constraints to work, one of the bounds must not be zero. For example `$lb=1$` and `$ub=10$` or `$lb=-10$` and `$ub=-1$`
+
+### Creating a Model
+***
+Instead of using the `createModel` function, a minimum up-time and a minimum down-time can only be used if a model is created with `creatModelUC` function. Like the the parameter-variant models, `createModelUC` can only be called after you have defined a controller, set the minimum up-time and minimum down-time constraints and provide the controller as fifth argument: 
+
+```matlab
+controller = SymbolicController( numScenarios );
+controller.addMinUpDownConstraint( ... );
+model = createModelUC( @my_model_fun, T_s, numScenarios, implicitPrediction, controller);
+```
+Based on the number of inputs that are time constrained the same amount of `binvar` variables are created.
+### Additional Parameters in the Internal Model Representation
+|Field|Description|
+|-----|-----------|
+|onoff|Symbolic expression representing the on or off status of a unit (an input), `binvar` of size of number of `minUpDownConstraintsTemp`
+
+
+
