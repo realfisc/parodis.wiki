@@ -2,6 +2,6 @@
 Instead of using the `createModel` function, a minimum up-time and a minimum downtime can only be used if a model is created with `creatModelUC` function.
 
 `
-model = createModelUC( @my_model_fun, T_s, numScenarios, implicitPrediction );
+> model = createModelUC( @my_model_fun, T_s, numScenarios, implicitPrediction );
 `
 
