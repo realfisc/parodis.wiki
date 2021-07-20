@@ -2,7 +2,7 @@
 
 ----
 
-This fork of PARODIS introduces a new function to the framework. A minimum up-time and a minimum down-time can be added as constraints during the creation of an Ansatz 
+This fork of PARODIS introduces a new function to the framework. A minimum up-time and a minimum down-time can be added as constraints during the creation of an Ansatz. 
 
 
 ### Adding minumum up-time contraints and minimum downtime contraints
