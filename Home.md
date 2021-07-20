@@ -21,7 +21,7 @@ controller.addMinUpDownConstraint( variable="u", index, minDown, minUp, lb, ub, 
 Instead of using the `createModel` function, a minimum up-time and a minimum down-time can only be used if a model is created with `creatModelUC` function. Like the the parameter-variant models, `createModelUC` can only be called after you have defined a controller, set the minimum up-time and minimum down-time constraints and provide the controller as fifth argument: 
 
 ```matlab
-controller = SymbolicController( numScenarios );
+controller = SymbolicController();
 controller.addMinUpDownConstraint( ... );
 model = createModelUC( @my_model_fun, T_s, numScenarios, implicitPrediction, controller);
 ```
