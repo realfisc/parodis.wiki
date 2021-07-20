@@ -35,8 +35,8 @@ Based on the number of inputs that are time constrained, the same amount of `bin
 |Field|Value|Description|
 |-----|-----|-----------|
 |minUpDownConstraintsTemp|cell|cell array of minimum up-time constraint descriptions|
-|oldOnOff|[ ]|recent on/off history during the simulation, shifts after every prediction|
-|prevOnOff|[ ]|initial on/off history of all inputs before the start of simulation|
+|oldOnOff|[ ]|recent on/off history of all time constrained during the simulation, shifts after every prediction|
+|prevOnOff|[ ]|initial on/off history of all time constrained inputs before the start of simulation|
 |historyOnOff|cell|Cell array of size of `minUpDownConstraintsTemp`, where each cell contains `max(minUp,minDown)` `sdpvar` representing recent on/off history of the inout
 
 
