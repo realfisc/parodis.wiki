@@ -25,7 +25,7 @@ controller = SymbolicController( numScenarios );
 controller.addMinUpDownConstraint( ... );
 model = createModelUC( @my_model_fun, T_s, numScenarios, implicitPrediction, controller);
 ```
-Based on the number of inputs that are time constrained the same amount of `binvar` variables are created.
+Based on the number of inputs that are time constrained, the same amount of `binvar` variables  `onoff` are created and added to the solver for  optimization.
 ### Additional Parameters in the Internal Model Representation
 |Field|Description|
 |-----|-----------|
